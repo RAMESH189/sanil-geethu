@@ -151,7 +151,7 @@ export function VenueSection() {
 
                   {/* Venue label centered */}
                   <div className="absolute inset-0 flex flex-col items-center justify-center gap-2">
-                    <div className="text-2xl" style={{ color: color.glow, opacity: 0.4 }}>✦</div>
+                    <div className="text-2xl" style={{ color: color.glow, opacity: 0.2 }}>✦</div>
                     <p className="text-xs tracking-[0.3em] uppercase font-light" style={{ color: `rgba(${color.glowRgb},0.35)` }}>
                       {venue.venueType}
                     </p>
