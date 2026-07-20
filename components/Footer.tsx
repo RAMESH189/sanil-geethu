@@ -1,6 +1,5 @@
 'use client'
 
-import { Mail, Phone, MapPin } from 'lucide-react'
 import { weddingData } from '@/data/weddingData'
 
 const { color } = weddingData
@@ -39,7 +38,7 @@ export function Footer() {
           {/* Couple names */}
           <div className="text-center sm:text-left col-span-1 sm:col-span-2 md:col-span-1">
             <h3 className="text-2xl md:text-3xl font-serif font-bold mb-2 leading-snug" style={{ color: color.heading }}>
-              {weddingData.couple.bride} &amp; {weddingData.couple.groom}
+              {weddingData.couple.groom} &amp; {weddingData.couple.bride}
             </h3>
             <p className="text-xs tracking-[0.3em] uppercase font-light" style={{ color: color.whiteBackGround }}>
               Forever Starts Here
@@ -59,7 +58,7 @@ export function Footer() {
             Made with <span style={{ color: color.whiteBackGround }}>♡</span> for a special day
           </p>
           <p className="text-xs font-light" style={{ color: `rgba(${color.headingRgb})` }}>
-            © {new Date().getFullYear()} {weddingData.couple.bride} &amp; {weddingData.couple.groom}. All rights reserved.
+            © {new Date().getFullYear()} {weddingData.couple.groom} &amp; {weddingData.couple.bride}. All rights reserved.
           </p>
         </div>
 

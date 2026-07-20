@@ -173,7 +173,6 @@ export function GallerySection() {
                 {isVideoItem(image) ? (
                   <video
                     src={image.src}
-                    poster={image.poster}
                     className="w-full h-full object-cover"
                     autoPlay
                     muted
@@ -243,7 +242,6 @@ export function GallerySection() {
                   />
                   <video
                     src={video.src}
-                    poster={video.poster}
                     className="w-full block"
                     style={{ maxHeight: '75vw', objectFit: 'cover' }}
                     // controls
@@ -441,7 +439,6 @@ export function GallerySection() {
               {isVideoItem(PHOTOS[selectedImage]) ? (
                 <video
                   src={PHOTOS[selectedImage].src}
-                  poster={PHOTOS[selectedImage].poster}
                   className="w-full h-full object-contain"
                   controls
                   autoPlay

@@ -200,7 +200,7 @@ export function CountdownSection() {
             className="text-xs tracking-[0.3em] uppercase font-light"
             style={{ color: color.whiteBackGround }}
           >
-            On May 10th, 2026
+            On {weddingData?.weddingDateInWords}
           </p>
         </div>
       </div>

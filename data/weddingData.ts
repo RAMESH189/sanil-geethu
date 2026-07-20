@@ -11,6 +11,7 @@ export const weddingData = {
   },
 
   weddingDate: "2026-08-17",
+  weddingDateInWords: "Aug 17th, 2026",
   weddingTime: "11:30 AM",
 
   invitationMessage: {
