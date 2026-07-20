@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     siteName: 'Sanil & Geethu Wedding',
     images: [
       {
-        url: '/favicon.png',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
         alt: 'Sanil & Geethu Wedding Invitation',
