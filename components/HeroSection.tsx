@@ -151,9 +151,9 @@ export function HeroSection() {
         {/* Names */}
         <div ref={titleRef} className="mb-6">
           <h1 className="text-6xl md:text-7xl font-serif font-bold leading-tight" style={{ color: color.heading }}>
-            <span className="name block">{weddingData.couple.bride}</span>
-            <span className="name text-5xl md:text-6xl" style={{ color: color.glow }}>&</span>
             <span className="name block">{weddingData.couple.groom}</span>
+            <span className="name text-5xl md:text-6xl" style={{ color: color.glow }}>&</span>
+            <span className="name block">{weddingData.couple.bride}</span>
           </h1>
         </div>
 

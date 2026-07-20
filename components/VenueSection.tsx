@@ -161,8 +161,8 @@ export function VenueSection() {
                 {/* Content */}
                 <div ref={index === 0 ? contentRef : undefined} className="space-y-6" style={{ direction: 'ltr' }}>
                   {/* Badge */}
-                  <div className="content-item inline-flex items-center gap-2 px-3 py-1.5 rounded-full" style={{ background: `rgba(${color.glowRgb},0.08)`, border: `1px solid rgba(${color.glowRgb},0.2)` }}>
-                    <span className="text-xs tracking-widest uppercase font-light" style={{ color: color.primary }}>
+                  <div className="content-item inline-flex items-center gap-2 px-3 py-1.5 rounded-full" style={{ background: `${color.whiteBackGround}`, border: `1px solid rgba(${color.glowRgb},0.2)` }}>
+                    <span className="text-xs tracking-widest uppercase font-light" style={{ color: color.primary, fontWeight: 600 }}>
                       {venue.venueType}
                     </span>
                   </div>
@@ -175,8 +175,8 @@ export function VenueSection() {
                     <p className="text-sm md:text-base font-light leading-relaxed" style={{ color: `rgba(${color.headingRgb},0.6)`, lineHeight: 1.75 }}>
                       {venue.description}
                     </p>
-                    <div className="content-item inline-flex items-center gap-2 px-3 py-1.5 mt-2 rounded-full" style={{ background: `rgba(${color.glowRgb},0.08)`, border: `1px solid rgba(${color.glowRgb},0.2)` }}>
-                      <span className="text-xs tracking-widest uppercase font-light" style={{ color: color.primary }}>
+                    <div className="content-item inline-flex items-center gap-2 px-3 py-1.5 mt-2 rounded-full" style={{ background: `rgba(${color.glowRgb},0.08)`, border: `1px solid ${color.whiteBackGround}` }}>
+                      <span className="text-xs tracking-widest uppercase font-light" style={{ color: color.whiteBackGround }}>
                         {venue.date} - {venue.time}
                       </span>
                     </div>
@@ -201,30 +201,39 @@ export function VenueSection() {
                       href={venue.location}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="venue-btn inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl text-sm font-semibold tracking-widest uppercase"
+                      className="venue-btn group inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl text-sm font-semibold tracking-widest uppercase cursor-pointer"
                       style={{
-                        background: `linear-gradient(135deg, rgba(${color.glowRgb},0.12), rgba(${color.glowRgb},0.06))`,
-                        border: `1px solid rgba(${color.glowRgb},0.3)`,
-                        color: color.headingRgb,
-                        transition: 'background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease',
+                        background: color.primary,
+                        border: `1px solid ${color.primary}`,
+                        color: color.whiteBackGround,
+                        boxShadow: `0 4px 16px rgba(${color.glowRgb},0.35)`,
+                        transition: 'background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease',
                       }}
                       onMouseEnter={(e) => {
                         const el = e.currentTarget
-                        el.style.background = `linear-gradient(135deg, rgba(${color.glowRgb},0.22), rgba(${color.glowRgb},0.1))`
-                        el.style.borderColor = `rgba(${color.glowRgb},0.55)`
-                        el.style.boxShadow = `0 0 24px rgba(${color.glowRgb},0.18)`
+                        el.style.background = color.whiteBackGround
+                        el.style.borderColor = color.primary
+                        el.style.color = color.primary
+                        el.style.boxShadow = `0 8px 24px rgba(${color.glowRgb},0.3)`
                         el.style.transform = 'translateY(-2px)'
                       }}
                       onMouseLeave={(e) => {
                         const el = e.currentTarget
-                        el.style.background = `linear-gradient(135deg, rgba(${color.glowRgb},0.12), rgba(${color.glowRgb},0.06))`
-                        el.style.borderColor = `rgba(${color.glowRgb},0.3)`
-                        el.style.boxShadow = 'none'
+                        el.style.background = color.primary
+                        el.style.borderColor = color.primary
+                        el.style.color = color.whiteBackGround
+                        el.style.boxShadow = `0 4px 16px rgba(${color.glowRgb},0.35)`
                         el.style.transform = 'translateY(0)'
                       }}
                     >
                       <MapPin className="w-4 h-4" />
                       {`${venue.venueType} Location`}
+                      <span
+                        className="transition-transform duration-300 group-hover:translate-x-1"
+                        style={{ marginLeft: '2px' }}
+                      >
+                        →
+                      </span>
                     </Link>
                   </div>
                 </div>

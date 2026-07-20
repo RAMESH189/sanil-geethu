@@ -1,6 +1,6 @@
 export const weddingData = {
   music: {
-    src: "/song.mp3",
+    src: "/song.mp4",
     volume: 0.6,
   },
 
@@ -85,16 +85,16 @@ export const weddingData = {
   gallery: [
     { id: 1, src: "/image1.jpeg", alt: "Bride & Groom", type: "image" },
     { id: 2, src: "/image2.jpeg", alt: "Bride & Groom", type: "image" },
-    { id: 3, src: "/image3.jpeg", alt: "Bride & Groom", type: "image" },
-    { id: 4, src: "/image4.jpeg", alt: "Bride & Groom", type: "image" },
+    { id: 3, src: "/image4.jpeg", alt: "Bride & Groom", type: "image" },
+    { id: 4, src: "/image3.jpeg", alt: "Bride & Groom", type: "image" },
     { id: 5, src: "/image5.jpeg", alt: "Bride & Groom", type: "image" },
     { id: 6, src: "/image6.jpeg", alt: "Bride & Groom", type: "image" },
-    { id: 7, src: "/image7.jpeg", alt: "Bride & Groom", type: "image" },
-    { id: 8, src: "/image8.jpeg", alt: "Bride & Groom", type: "image" },
+    { id: 7, src: "/image8.jpeg", alt: "Bride & Groom", type: "image" },
+    { id: 8, src: "/image7.jpeg", alt: "Bride & Groom", type: "image" },
     { id: 9, src: "/image9.jpeg", alt: "Bride & Groom", type: "image" },
-    { id: 10, src: "/image10.jpeg", alt: "Bride & Groom", type: "image" },
+    { id: 10, src: "/image12.jpeg", alt: "Bride & Groom", type: "image" },
     { id: 11, src: "/image11.jpeg", alt: "Bride & Groom", type: "image" },
-    { id: 12, src: "/image12.jpeg", alt: "Bride & Groom", type: "image" },
+    { id: 12, src: "/image10.jpeg", alt: "Bride & Groom", type: "image" },
     { id: 13, src: "/image13.jpeg", alt: "Bride & Groom", type: "image" },
     { id: 14, src: "/image14.jpeg", alt: "Bride & Groom", type: "image" },
   ],

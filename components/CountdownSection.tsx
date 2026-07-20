@@ -93,7 +93,7 @@ export function CountdownSection() {
 
   return (
     <section
-      className="py-20 md:py-28 px-4 relative overflow-hidden"
+      className="py-15 mx:py-28 px-4 relative overflow-hidden"
       
     >
       {/* Grain */}
