@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     siteName: 'Sanil & Geethu Wedding',
     images: [
       {
-        url: '/og-image.png',
+        url: '/og-image.jpg',
         width: 1200,
         height: 630,
         alt: 'Sanil & Geethu Wedding Invitation',
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title: 'Sanil & Geethu Wedding',
     description:
       'Join us in celebrating the wedding of Sanil & Geethu on August 17, 2026.',
-    images: ['/og-image.png'],
+    images: ['/og-image.jpg'],
   },
   icons: {
     icon: '/favicon.png',
